@@ -161,7 +161,7 @@ Kotlin 支持以下操作符和特殊符号：
    - 引用一个来自外部作用域的 [“this”表达式](this-expressions.md#限定的-this)。
    - 引用一个[外部超类](inheritance.md#调用超类实现)。
  * `;` 分隔位于同一行的多个语句。
- * `$` 在[字符串模版](strings.md#字符串模板)中引用变量或者表达式。
+ * `$` 在[字符串模板](strings.md#字符串模板)中引用变量或者表达式。
  * `_`
    - 在 [lambda 表达式](lambdas.md#下划线用于未使用的变量)中代替未使用的参数。
    - 在[解构声明](destructuring-declarations.md#下划线用于未使用的变量)中代替未使用的参数。

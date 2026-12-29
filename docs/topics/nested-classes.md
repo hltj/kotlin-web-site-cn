@@ -58,7 +58,7 @@ window.addMouseListener(object : MouseAdapter() {
 })
 ```
 
-> 对于 JVM 平台, 如果对象是函数式 Java 接口（即具有单个抽象方法的
+> 对于 JVM 平台，如果对象是函数式 Java 接口（即具有单个抽象方法的
 > Java 接口）的实例，可以使用带接口类型前缀的 lambda 表达式创建它：
 >
 >```kotlin
