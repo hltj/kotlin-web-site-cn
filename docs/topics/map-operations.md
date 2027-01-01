@@ -226,7 +226,7 @@ fun main() {
 
 还可以通过键或值从可变 Map 中删除条目。
 在 Map 的 `.keys` 或 `.values` 中调用 `remove()` 并提供键或值来删除条目。
-在 `.values` 中调用时， `remove()` 仅删除给定值匹配到的的第一个条目。
+在 `.values` 中调用时， `remove()` 仅删除给定值匹配到的第一个条目。
 
 ```kotlin
 

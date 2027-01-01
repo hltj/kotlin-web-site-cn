@@ -92,7 +92,7 @@ class Unrelated(o: Outer) {
 
 ### 构造函数
 
-使用以下语法来指定一个类的的主构造函数的可见性：
+使用以下语法来指定一个类的主构造函数的可见性：
 
 > You need to add an explicit `constructor` keyword.
 >

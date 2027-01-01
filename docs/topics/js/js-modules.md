@@ -212,5 +212,5 @@ external fun sayHello(name: String)
 
 Kotlin 以 Kotlin/JS 标准库作为单个文件分发，该文件本身被编译为 UMD 模块，
 因此可以使用上述任何模块系统。在大多数 Kotlin/JS 使用场景中，建议对
-`kotlin-stdlib-js` 使用 Gradle 依赖项, 它也在 NPM 上作为 [`kotlin` ](https://www.npmjs.com/package/kotlin)
+`kotlin-stdlib-js` 使用 Gradle 依赖项，它也在 NPM 上作为 [`kotlin` ](https://www.npmjs.com/package/kotlin)
 包提供。
